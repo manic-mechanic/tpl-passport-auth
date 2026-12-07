@@ -13,11 +13,11 @@
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json"
   },
   "dependencies": {
-    "@better-auth/expo": "^1.7.28",
+    "@better-auth/expo": "^1.7.29",
     "@libsql/client": "^0.18.0",
     "@libsql/kysely-libsql": "^0.4.1",
-    "@sentry/cloudflare": "^11.19.0",
-    "@sentry/hono": "^11.19.0",
+    "@sentry/cloudflare": "^11.23.0",
+    "@sentry/hono": "^11.23.0",
     "aws4fetch": "^1.0.20",
     "better-auth": "^1.7.25",
     "hono": "^4.13.23",
@@ -25,10 +25,10 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261127.1",
+    "@cloudflare/workers-types": "^5.20261202.1",
     "@types/node": "^22.20.7",
     "typescript": "^5.8.3",
     "vitest": "^5.1.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.171.0"
   }
 }
